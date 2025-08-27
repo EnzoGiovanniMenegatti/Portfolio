@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 0, 0, 0.534);
+    height: 40px;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 20px;
+    position: fixed;
+    width: 98%;
+}
+
+.cabecalho a{
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+}
+
+main{
+    padding-top: 60px;
+}
+
+main h1{
+    text-align: center;
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+}
+
+.aboutme {
+    margin-top: 150px;
+    margin-bottom: 150px;
+    margin-left: 150px;
+    width: 300px;
+}
+
+.imageMe {
+    height: 300px;
+    width: 300px;
+    margin-top: 150px;
+    margin-right: 150px;
+    margin-bottom: 150px;
+    border-radius: 100%;
+}
+
+.projects{
+    background-color: goldenrod;
+    display: flex;
+    justify-content: space-between;
+}
+
+.projects a {
+    display: flex;
+    justify-content: center;
+}
+
+.imgproject{
+    height: 300px;
+    width: 300px;
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-radius: 100%;
+}
+
+.pe {
+    display: flexbox;
+    justify-content: center;
+}
